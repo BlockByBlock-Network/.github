@@ -1,0 +1,51 @@
+# Block by Block
+
+We build **CommunityPulse**: bots for Telegram and Discord that help crypto projects understand, run and grow their community, and turn members into real users of their product.
+
+Everything in one dashboard: stats, retention, mood, daily summaries, team performance, FAQ answers, translations, quests and leaderboards, Verified Missions and Referrals.
+
+**Our mission:** connect crypto communities with the products behind them. We help projects see who's really active, keep the people who matter, and turn members into real users.
+
+---
+
+## CommunityPulse
+
+Add the bot to your Telegram group or Discord server as an admin, then open your dashboard. Your free 30-day trial starts automatically, no card needed.
+
+### Know your community
+
+- **Stats and trends:** messages, active members, joins and leaves, plus the days and hours your community is busiest.
+- **Retention:** whether new members are still around after 1, 2 and 4 weeks and who they are, and how many active members come back each day and week.
+- **Mood:** how the mood of your community is changing, day by day and week by week.
+- **Daily and weekly summaries:** what happened and what to do next, sent privately to your team.
+
+### Run it with less work
+
+- **FAQ answers:** answers your members' common questions with your own answers, after giving your team the first chance to reply. Build the FAQ from your website, a PDF or your team's own replies in the chat.
+- **Translations:** turns your announcements into your members' languages.
+- **Team performance:** how each team member is doing, including messages, replies to members, days active and work shifts.
+
+### Grow and reward
+
+- **Quests, points and leaderboards:** daily quests and badges for members who take part. On Discord there's also a points shop and giveaways.
+- **Verified Missions:** reward members for real actions in your product, like signing up or making a deposit, checked by your own system.
+- **Referrals:** a tracked invite link for each KOL, campaign or place you share your community. See who joined, who stayed and what each new member cost.
+
+---
+
+## Links
+
+- Website: [blockbyblock.network](https://blockbyblock.network)
+- Telegram bot: [@CommunityPulseApp_bot](https://t.me/CommunityPulseApp_bot)
+- Discord dashboard: [dashboard.blockbyblock.network](https://dashboard.blockbyblock.network)
+- Developer docs (Verified Missions): [community.blockbyblock.network/missions-docs](https://community.blockbyblock.network/missions-docs/)
+- How we test it: [community.blockbyblock.network/results](https://community.blockbyblock.network/results/)
+- Case study: [Web3 Payments pilot](https://blockbyblock.network/case-studies/web3payments)
+- X: [@BlockByBlock_HQ](https://x.com/BlockByBlock_HQ)
+- LinkedIn: [Block by Block](https://www.linkedin.com/company/block-by-block-network/)
+- YouTube: [@BlockByBlock_Hq](https://www.youtube.com/@BlockByBlock_Hq)
+- Discord: [Block by Block server](https://discord.gg/8WjfmRWKgJ)
+
+**Contact:** [team@blockbyblock.network](mailto:team@blockbyblock.network)
+
+**Found a security problem?** Please email [team@blockbyblock.network](mailto:team@blockbyblock.network) and we'll get back to you quickly.
