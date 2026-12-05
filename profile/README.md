@@ -33,18 +33,34 @@ Add the bot to your Telegram group or Discord server as an admin, then open your
 
 ---
 
+## How we test it
+
+We test CommunityPulse before and after every major change, on messages it has never seen, and publish the results.
+
+- **Mood:** 99.5% read correctly on 884 everyday messages, and 94% on 378 real messages from a live Telegram community.
+- **Questions:** 99% of real questions picked up across 3,924 checks, and small talk left alone in all 840 checks.
+- **FAQ answers:** 381 of 388 answers fully correct, and no answer posted where no FAQ applied.
+- **Dashboard:** all 36 numbers checked matched a direct count of the raw data.
+- **Referrals:** nobody credited to the wrong link in a test with 5,000 people joining.
+- **Translations:** 96.5% fine to post across 370 translations in 10 languages, with links, @handles and $tickers kept exactly.
+- **Security:** 32 full security audits, and encrypted nightly backups with a tested restore.
+
+Full results: [community.blockbyblock.network/results](https://community.blockbyblock.network/results/)
+
+---
+
 ## Links
 
 - Website: [blockbyblock.network](https://blockbyblock.network)
 - Telegram bot: [@CommunityPulseApp_bot](https://t.me/CommunityPulseApp_bot)
 - Discord dashboard: [dashboard.blockbyblock.network](https://dashboard.blockbyblock.network)
 - Developer docs (Verified Missions): [community.blockbyblock.network/missions-docs](https://community.blockbyblock.network/missions-docs/)
-- How we test it: [community.blockbyblock.network/results](https://community.blockbyblock.network/results/)
 - Case study: [Web3 Payments pilot](https://blockbyblock.network/case-studies/web3payments)
 - X: [@BlockByBlock_HQ](https://x.com/BlockByBlock_HQ)
 - LinkedIn: [Block by Block](https://www.linkedin.com/company/block-by-block-network/)
 - YouTube: [@BlockByBlock_Hq](https://www.youtube.com/@BlockByBlock_Hq)
 - Discord: [Block by Block server](https://discord.gg/8WjfmRWKgJ)
+- [Privacy policy](https://blockbyblock.network/privacy) · [Terms](https://blockbyblock.network/terms)
 
 **Contact:** [team@blockbyblock.network](mailto:team@blockbyblock.network)
 
