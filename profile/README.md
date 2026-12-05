@@ -33,6 +33,21 @@ Add the bot to your Telegram group or Discord server as an admin, then open your
 
 ---
 
+## Case study: Web3Payments pilot
+
+Web3Payments, who build token launch tools for Web3 teams, ran CommunityPulse in their Telegram group for four months (July to November 2026) and let us share what happened.
+
+- **18× more replies** from members in the first week of quests, and 3.4× more messages.
+- Members who did quests wrote **7× more** than those who didn't.
+- **414 people joined** in August and September, but only **7** were still writing after their first week. No member count shows that.
+
+> "Our member count told us we were growing. CommunityPulse showed us who was actually staying and talking, and the quests got members replying to each other instead of just saying GM. We liked it enough to add it to our Discord too."
+> — The Web3Payments team
+
+[Read the full case study](https://blockbyblock.network/case-studies/web3payments)
+
+---
+
 ## How we test it
 
 We test CommunityPulse before and after every major change, on messages it has never seen, and publish the results.
@@ -55,7 +70,7 @@ We test CommunityPulse before and after every major change, on messages it has n
 - Telegram bot: [@CommunityPulseApp_bot](https://t.me/CommunityPulseApp_bot)
 - Discord dashboard: [dashboard.blockbyblock.network](https://dashboard.blockbyblock.network)
 - Developer docs (Verified Missions): [community.blockbyblock.network/missions-docs](https://community.blockbyblock.network/missions-docs/)
-- Case study: [Web3 Payments pilot](https://blockbyblock.network/case-studies/web3payments)
+- Case study: [Web3Payments pilot](https://blockbyblock.network/case-studies/web3payments)
 - X: [@BlockByBlock_HQ](https://x.com/BlockByBlock_HQ)
 - LinkedIn: [Block by Block](https://www.linkedin.com/company/block-by-block-network/)
 - YouTube: [@BlockByBlock_Hq](https://www.youtube.com/@BlockByBlock_Hq)
